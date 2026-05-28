@@ -1,0 +1,14 @@
+[
+  {
+    "country": "KR",
+    "city": "Seoul",
+    "address": "123 Bukchon-ro, Jongno-gu, Seoul",
+    "phone": "+82 2 738 2318"
+  },
+  {
+    "country": "RU",
+    "city": "Moscow",
+    "address": "Bolshaya Pirogovskaya St., 13, Moscow",
+    "phone": "+7 495 783 9170"
+  }
+]

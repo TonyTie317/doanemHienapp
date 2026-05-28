@@ -1,0 +1,11 @@
+[
+  { "id": "S-RU-F1", "tourId": "ru-8n7d-01", "type": "food", "name": "Nhà hàng Việt Nam Saigon", "address": "Prospekt Mira 140", "nearHotelOfDay": 3, "distanceMeters": 350 },
+  { "id": "S-RU-F2", "tourId": "ru-8n7d-01", "type": "food", "name": "Cafe Pushkin (cuisine Nga)", "address": "Tverskoy Boulevard 26A", "nearHotelOfDay": 3, "distanceMeters": 5500 },
+  { "id": "S-RU-F3", "tourId": "ru-8n7d-01", "type": "food", "name": "Mu-Mu Russian Canteen", "address": "Prospekt Mira 130", "nearHotelOfDay": 3, "distanceMeters": 200 },
+  { "id": "S-RU-S1", "tourId": "ru-8n7d-01", "type": "shopping", "name": "VDNH Souvenir Center", "address": "Prospekt Mira 119", "nearHotelOfDay": 3, "distanceMeters": 600 },
+  { "id": "S-RU-S2", "tourId": "ru-8n7d-01", "type": "shopping", "name": "Auchan Hypermarket", "address": "Yaroslavskoye Shosse 54", "nearHotelOfDay": 3, "distanceMeters": 1500 },
+  { "id": "S-RU-S3", "tourId": "ru-8n7d-01", "type": "shopping", "name": "Detsky Mir Children Store", "address": "Lubyanka Square 2", "nearHotelOfDay": 3, "distanceMeters": 7000 },
+  { "id": "S-RU-P1", "tourId": "ru-8n7d-01", "type": "pharmacy", "name": "36.6 Pharmacy VDNH", "address": "Prospekt Mira 148", "nearHotelOfDay": 3, "distanceMeters": 250 },
+  { "id": "S-RU-P2", "tourId": "ru-8n7d-01", "type": "pharmacy", "name": "Stolichki Pharmacy", "address": "Prospekt Mira 122", "nearHotelOfDay": 3, "distanceMeters": 400 },
+  { "id": "S-RU-P3", "tourId": "ru-8n7d-01", "type": "pharmacy", "name": "Rigla Pharmacy", "address": "Yaroslavskaya 8", "nearHotelOfDay": 3, "distanceMeters": 650 }
+]

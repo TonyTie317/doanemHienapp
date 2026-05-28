@@ -1,0 +1,78 @@
+{
+  "tourId": "ru-8n7d-01",
+  "days": [
+    {
+      "dayIndex": 1,
+      "title": "Ngày 1 — Hà Nội → Moscow",
+      "items": [
+        { "time": "20:00", "location": "Sân bay Nội Bài T2", "activity": "Tập trung làm thủ tục" },
+        { "time": "23:30", "location": "SU291", "activity": "Bay thẳng Aeroflot đi Moscow" }
+      ],
+      "meetingPoint": { "time": "20:00", "location": "Quầy Aeroflot, Nội Bài T2" }
+    },
+    {
+      "dayIndex": 2,
+      "title": "Ngày 2 — Moscow city tour",
+      "items": [
+        { "time": "07:30", "location": "Quảng trường Đỏ", "activity": "Tham quan ngoại thất Kremlin, Lăng Lenin" },
+        { "time": "12:00", "location": "Arbat", "activity": "Ăn trưa món Nga, đi bộ phố cổ" },
+        { "time": "15:00", "location": "Đồi Chim Sẻ", "activity": "Ngắm toàn cảnh Moscow" }
+      ],
+      "meetingPoint": { "time": "07:30", "location": "Sảnh Azimut Hotel Smolenskaya" }
+    },
+    {
+      "dayIndex": 3,
+      "title": "Ngày 3 — Metro · Izmailovo · GUM",
+      "items": [
+        { "time": "08:00", "location": "Sảnh Cosmos Hotel", "activity": "Tập trung khởi hành" },
+        { "time": "09:00", "location": "Ga tàu điện ngầm Moscow", "activity": "Tham quan 5 ga nổi tiếng" },
+        { "time": "13:00", "location": "Izmailovo Kremlin", "activity": "Mua sắm souvenir, ăn trưa" },
+        { "time": "16:00", "location": "GUM", "activity": "Mua sắm cao cấp" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh Cosmos Hotel Moscow" }
+    },
+    {
+      "dayIndex": 4,
+      "title": "Ngày 4 — Moscow → Saint Petersburg (Sapsan)",
+      "items": [
+        { "time": "06:00", "location": "Ga Leningradsky", "activity": "Lên tàu Sapsan" },
+        { "time": "10:00", "location": "Ga Moskovsky, SPB", "activity": "Đến SPB, ăn trưa" },
+        { "time": "14:00", "location": "Nhà thờ Máu Cứu Thế", "activity": "Tham quan" }
+      ],
+      "meetingPoint": { "time": "05:30", "location": "Sảnh Cosmos Hotel Moscow" }
+    },
+    {
+      "dayIndex": 5,
+      "title": "Ngày 5 — Cung điện Mùa Đông · Hermitage",
+      "items": [
+        { "time": "08:30", "location": "Hermitage", "activity": "Tham quan bảo tàng" },
+        { "time": "14:00", "location": "Đại lộ Nevsky", "activity": "Đi bộ, mua sắm" }
+      ],
+      "meetingPoint": { "time": "08:30", "location": "Sảnh Park Inn Pulkovskaya" }
+    },
+    {
+      "dayIndex": 6,
+      "title": "Ngày 6 — Peterhof",
+      "items": [
+        { "time": "08:00", "location": "Cung điện Peterhof", "activity": "Tham quan hệ thống đài phun nước" },
+        { "time": "13:00", "location": "Nhà hàng Nga", "activity": "Ăn trưa" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh Park Inn Pulkovskaya" }
+    },
+    {
+      "dayIndex": 7,
+      "title": "Ngày 7 — Tự do SPB",
+      "items": [
+        { "time": "Cả ngày", "location": "Saint Petersburg", "activity": "Tự do mua sắm" }
+      ]
+    },
+    {
+      "dayIndex": 8,
+      "title": "Ngày 8 — Pulkovo → Hà Nội",
+      "items": [
+        { "time": "10:00", "location": "Sân bay Pulkovo", "activity": "Làm thủ tục bay về" }
+      ],
+      "meetingPoint": { "time": "07:00", "location": "Sảnh Park Inn Pulkovskaya" }
+    }
+  ]
+}

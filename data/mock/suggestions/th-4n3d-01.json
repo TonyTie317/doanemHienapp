@@ -1,0 +1,11 @@
+[
+  { "id": "S-TH-F1", "tourId": "th-4n3d-01", "type": "food", "name": "Phở Việt Pattaya", "address": "Beach Road Soi 12, Pattaya", "nearHotelOfDay": 1, "distanceMeters": 220 },
+  { "id": "S-TH-F2", "tourId": "th-4n3d-01", "type": "food", "name": "Mum Aroi Seafood", "address": "Naklua Soi 4, Pattaya", "nearHotelOfDay": 1, "distanceMeters": 1800 },
+  { "id": "S-TH-F3", "tourId": "th-4n3d-01", "type": "food", "name": "Pattaya Floating Market Food", "address": "Sukhumvit Rd Km 14", "nearHotelOfDay": 1, "distanceMeters": 7500 },
+  { "id": "S-TH-S1", "tourId": "th-4n3d-01", "type": "shopping", "name": "Central Festival Pattaya", "address": "Beach Road, Pattaya", "nearHotelOfDay": 1, "distanceMeters": 600 },
+  { "id": "S-TH-S2", "tourId": "th-4n3d-01", "type": "shopping", "name": "Mike Shopping Mall", "address": "Beach Road, Pattaya", "nearHotelOfDay": 1, "distanceMeters": 400 },
+  { "id": "S-TH-S3", "tourId": "th-4n3d-01", "type": "shopping", "name": "Pattaya Night Bazaar", "address": "Second Road", "nearHotelOfDay": 1, "distanceMeters": 350 },
+  { "id": "S-TH-P1", "tourId": "th-4n3d-01", "type": "pharmacy", "name": "Boots Pharmacy Beach Rd", "address": "Beach Road Soi 10", "nearHotelOfDay": 1, "distanceMeters": 180 },
+  { "id": "S-TH-P2", "tourId": "th-4n3d-01", "type": "pharmacy", "name": "Watsons Central Festival", "address": "Central Festival B1", "nearHotelOfDay": 1, "distanceMeters": 600 },
+  { "id": "S-TH-P3", "tourId": "th-4n3d-01", "type": "pharmacy", "name": "Save Drug Pharmacy", "address": "Second Road Soi 7", "nearHotelOfDay": 1, "distanceMeters": 500 }
+]

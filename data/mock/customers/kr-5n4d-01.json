@@ -1,0 +1,62 @@
+[
+  {
+    "id": "C-KR-001",
+    "tourId": "kr-5n4d-01",
+    "fullName": "NGUYEN VAN A",
+    "phone": "0901234567",
+    "roomNumber": "502",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  },
+  {
+    "id": "C-KR-002",
+    "tourId": "kr-5n4d-01",
+    "fullName": "TRAN THI BICH",
+    "phone": "0912345678",
+    "roomNumber": "503",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  },
+  {
+    "id": "C-KR-003",
+    "tourId": "kr-5n4d-01",
+    "fullName": "LE VAN CUONG",
+    "phone": "0987111222",
+    "roomNumber": "504",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  },
+  {
+    "id": "C-KR-004",
+    "tourId": "kr-5n4d-01",
+    "fullName": "PHAM HUY DUC",
+    "phone": "0933444555",
+    "roomNumber": "601",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  },
+  {
+    "id": "C-KR-005",
+    "tourId": "kr-5n4d-01",
+    "fullName": "PHAM THUY HANG",
+    "phone": "0933444555",
+    "roomNumber": "601",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  },
+  {
+    "id": "C-KR-006",
+    "tourId": "kr-5n4d-01",
+    "fullName": "HOANG MINH KHANH",
+    "phone": "0977888999",
+    "roomNumber": "602",
+    "busPlate": "50A-12345",
+    "guideName": "Trần Minh B",
+    "guidePhone": "+82 10 9876 5432"
+  }
+]

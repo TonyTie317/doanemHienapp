@@ -1,0 +1,11 @@
+[
+  { "id": "S-KR-F1", "tourId": "kr-5n4d-01", "type": "food", "name": "Phở Hoa Vietnam", "address": "Euljiro 4-ga, Jung-gu, Seoul", "nearHotelOfDay": 2, "distanceMeters": 320, "note": "Phở bò gia truyền, mở 10:00–22:00" },
+  { "id": "S-KR-F2", "tourId": "kr-5n4d-01", "type": "food", "name": "Quán Bún Bò Huế Saigon", "address": "Cheonggyecheon-ro 60", "nearHotelOfDay": 2, "distanceMeters": 480 },
+  { "id": "S-KR-F3", "tourId": "kr-5n4d-01", "type": "food", "name": "Korean BBQ Maeun-tang", "address": "Dongdaemun-gu, Seoul", "nearHotelOfDay": 2, "distanceMeters": 700 },
+  { "id": "S-KR-S1", "tourId": "kr-5n4d-01", "type": "shopping", "name": "Doota Mall", "address": "Jangchungdan-ro, Jung-gu", "nearHotelOfDay": 2, "distanceMeters": 550 },
+  { "id": "S-KR-S2", "tourId": "kr-5n4d-01", "type": "shopping", "name": "Migliore Dongdaemun", "address": "Euljiro 6-ga", "nearHotelOfDay": 2, "distanceMeters": 600 },
+  { "id": "S-KR-S3", "tourId": "kr-5n4d-01", "type": "shopping", "name": "Olive Young Dongdaemun", "address": "Cheonggyecheon-ro 250", "nearHotelOfDay": 2, "distanceMeters": 280 },
+  { "id": "S-KR-P1", "tourId": "kr-5n4d-01", "type": "pharmacy", "name": "Sungsim Pharmacy", "address": "Euljiro 5-ga", "nearHotelOfDay": 2, "distanceMeters": 200 },
+  { "id": "S-KR-P2", "tourId": "kr-5n4d-01", "type": "pharmacy", "name": "Onnuri Pharmacy", "address": "Cheonggyecheon-ro 220", "nearHotelOfDay": 2, "distanceMeters": 350 },
+  { "id": "S-KR-P3", "tourId": "kr-5n4d-01", "type": "pharmacy", "name": "Hanmi Pharmacy", "address": "Dongdaemun station 4", "nearHotelOfDay": 2, "distanceMeters": 420 }
+]

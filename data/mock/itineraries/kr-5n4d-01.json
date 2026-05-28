@@ -1,0 +1,59 @@
+{
+  "tourId": "kr-5n4d-01",
+  "days": [
+    {
+      "dayIndex": 1,
+      "title": "Ngày 1 — Hà Nội → Incheon → Seoul",
+      "items": [
+        { "time": "06:00", "location": "Sân bay Nội Bài T2", "activity": "Tập trung, làm thủ tục", "note": "Mang hộ chiếu còn ≥ 6 tháng" },
+        { "time": "08:30", "location": "VN416", "activity": "Bay đi Incheon" },
+        { "time": "15:00", "location": "Seoul", "activity": "Nhận phòng, dùng tối tự do" }
+      ],
+      "meetingPoint": { "time": "06:00", "location": "Sảnh E, Sân bay Nội Bài T2" }
+    },
+    {
+      "dayIndex": 2,
+      "title": "Ngày 2 — Seoul nội đô",
+      "items": [
+        { "time": "07:30", "location": "Sảnh khách sạn Ramada", "activity": "Tập trung, ăn sáng buffet" },
+        { "time": "08:30", "location": "Cung Gyeongbokgung", "activity": "Tham quan + thuê Hanbok" },
+        { "time": "12:00", "location": "Insadong", "activity": "Ăn trưa món Hàn truyền thống" },
+        { "time": "14:00", "location": "Tháp N Seoul", "activity": "Lên đài quan sát" },
+        { "time": "18:30", "location": "Myeongdong", "activity": "Ăn tối + mua sắm tự do" }
+      ],
+      "meetingPoint": { "time": "07:30", "location": "Sảnh khách sạn Ramada Seoul Dongdaemun" }
+    },
+    {
+      "dayIndex": 3,
+      "title": "Ngày 3 — Đảo Nami · Vườn Petite France · Gangchon",
+      "items": [
+        { "time": "07:00", "location": "Sảnh khách sạn", "activity": "Tập trung khởi hành Chuncheon" },
+        { "time": "10:00", "location": "Đảo Nami", "activity": "Tham quan, chụp ảnh hàng cây ngân hạnh" },
+        { "time": "13:00", "location": "Gapyeong", "activity": "Ăn trưa gà tần sâm" },
+        { "time": "15:00", "location": "Petite France", "activity": "Khám phá làng Pháp" },
+        { "time": "18:00", "location": "Elysian Gangchon", "activity": "Nhận phòng resort, tối tự do" }
+      ],
+      "meetingPoint": { "time": "07:00", "location": "Sảnh khách sạn Ramada Seoul Dongdaemun" }
+    },
+    {
+      "dayIndex": 4,
+      "title": "Ngày 4 — Everland · Trung tâm mỹ phẩm",
+      "items": [
+        { "time": "08:00", "location": "Sảnh resort", "activity": "Trả phòng, khởi hành Everland" },
+        { "time": "10:00", "location": "Everland", "activity": "Vui chơi công viên giải trí" },
+        { "time": "15:00", "location": "Cosmetic Outlet", "activity": "Mua sắm mỹ phẩm" },
+        { "time": "19:00", "location": "Dongdaemun", "activity": "Ăn tối, mua sắm đêm" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh Elysian Gangchon Resort" }
+    },
+    {
+      "dayIndex": 5,
+      "title": "Ngày 5 — Incheon → Hà Nội",
+      "items": [
+        { "time": "06:00", "location": "Sảnh khách sạn", "activity": "Trả phòng, ra sân bay" },
+        { "time": "10:00", "location": "VN417", "activity": "Bay về Hà Nội" }
+      ],
+      "meetingPoint": { "time": "06:00", "location": "Sảnh khách sạn Ramada Seoul Dongdaemun" }
+    }
+  ]
+}

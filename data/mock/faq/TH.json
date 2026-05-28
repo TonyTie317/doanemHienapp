@@ -1,0 +1,43 @@
+[
+  {
+    "id": "th-visa",
+    "country": "TH",
+    "topic": "visa",
+    "keywords": ["visa", "thi thuc", "thai lan", "thailand"],
+    "question": "Visa Thái Lan?",
+    "answer": "Công dân Việt Nam được miễn visa du lịch ≤ 30 ngày. Chỉ cần hộ chiếu còn hạn ≥ 6 tháng."
+  },
+  {
+    "id": "th-luggage",
+    "country": "TH",
+    "topic": "luggage",
+    "keywords": ["hanh ly", "ky gui", "xach tay", "kg"],
+    "question": "Hành lý đi Thái Lan?",
+    "answer": "Vietnam Airlines: 1 kiện ≤ 23 kg + 1 xách tay ≤ 7 kg. Nên mang đồ mỏng nhẹ, áo bơi, kem chống nắng SPF 50+."
+  },
+  {
+    "id": "th-weather",
+    "country": "TH",
+    "topic": "weather",
+    "keywords": ["thoi tiet", "nong", "mua", "nhiet do", "khi hau"],
+    "question": "Thời tiết Thái Lan?",
+    "answer": "Tháng 5 nóng và bắt đầu mùa mưa: nắng gắt buổi trưa, mưa rào về chiều. Mang dù, áo khoác mỏng cho phòng máy lạnh.",
+    "seasonal": { "season": "summer", "tempRange": "28–34°C" }
+  },
+  {
+    "id": "th-currency",
+    "country": "TH",
+    "topic": "currency",
+    "keywords": ["tien", "baht", "thb", "doi tien", "ty gia"],
+    "question": "Đổi Baht ở đâu?",
+    "answer": "Tỷ giá tham khảo: 1 THB ≈ 720 VND. Đổi tại quầy Super Rich tại Bangkok (tỷ giá tốt nhất). Thẻ Visa/Master phổ biến tại trung tâm thương mại."
+  },
+  {
+    "id": "th-culture",
+    "country": "TH",
+    "topic": "culture",
+    "keywords": ["van hoa", "le nghi", "luu y", "wai", "thai"],
+    "question": "Lưu ý văn hóa Thái?",
+    "answer": "Chào bằng động tác Wai (chắp tay trước ngực). Không chạm đầu người khác, không chỉ chân vào tượng Phật. Mặc kín đáo khi vào chùa."
+  }
+]

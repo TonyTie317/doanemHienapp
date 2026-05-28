@@ -1,0 +1,43 @@
+[
+  {
+    "id": "kr-visa-basic",
+    "country": "KR",
+    "topic": "visa",
+    "keywords": ["visa", "thi thuc", "han quoc", "han", "giay to", "xin visa"],
+    "question": "Tôi cần visa gì để đi Hàn Quốc?",
+    "answer": "Công dân Việt Nam cần xin visa du lịch C-3-9 trước chuyến đi. Hồ sơ gồm: hộ chiếu (≥ 6 tháng), ảnh 3.5x4.5, sao kê tài khoản 3 tháng gần nhất, sổ hộ khẩu/CCCD, hợp đồng lao động. IMOS DH Group hỗ trợ làm visa trọn gói trước ngày khởi hành 14–21 ngày."
+  },
+  {
+    "id": "kr-luggage",
+    "country": "KR",
+    "topic": "luggage",
+    "keywords": ["hanh ly", "ky gui", "xach tay", "kg", "kien", "vali"],
+    "question": "Quy định hành lý khi bay Hàn Quốc?",
+    "answer": "Vietnam Airlines hạng phổ thông: 1 kiện ký gửi ≤ 23 kg và 1 xách tay ≤ 7 kg. Chất lỏng xách tay ≤ 100 ml/chai. Không mang pin lithium rời > 100Wh trong ký gửi."
+  },
+  {
+    "id": "kr-weather",
+    "country": "KR",
+    "topic": "weather",
+    "keywords": ["thoi tiet", "nong", "lanh", "mua", "nhiet do", "khi hau", "seoul"],
+    "question": "Thời tiết Hàn Quốc lúc này thế nào?",
+    "answer": "Mùa xuân Seoul mát, nắng nhẹ, có thể có gió bụi vàng cuối tháng 4. Khuyến nghị mặc áo gió, mang khẩu trang.",
+    "seasonal": { "season": "spring", "tempRange": "12–22°C" }
+  },
+  {
+    "id": "kr-currency",
+    "country": "KR",
+    "topic": "currency",
+    "keywords": ["tien", "won", "doi tien", "ty gia", "thanh toan"],
+    "question": "Đổi tiền sang Won ở đâu?",
+    "answer": "Tỷ giá tham khảo: 1 KRW ≈ 18.5 VND. Đổi tại quầy Myeongdong (tỷ giá tốt) hoặc T-Money cho metro/bus. Đa số cửa hàng nhận thẻ Visa/Master; nên có vài chục nghìn Won tiền mặt cho quán nhỏ."
+  },
+  {
+    "id": "kr-culture",
+    "country": "KR",
+    "topic": "culture",
+    "keywords": ["van hoa", "le nghi", "luu y", "phep tac", "han quoc"],
+    "question": "Lưu ý văn hóa khi du lịch Hàn?",
+    "answer": "Cúi chào nhẹ khi gặp người Hàn lớn tuổi. Bỏ giày khi vào nhà/ondol. Không ăn trước người lớn tuổi cùng bàn. Đường tàu điện ngầm cấm ăn uống."
+  }
+]

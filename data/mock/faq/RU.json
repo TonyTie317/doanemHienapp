@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ru-visa",
+    "country": "RU",
+    "topic": "visa",
+    "keywords": ["visa", "thi thuc", "nga", "russia", "giay to"],
+    "question": "Visa Nga thế nào?",
+    "answer": "Cần visa du lịch Nga, IMOS DH Group hỗ trợ trọn gói. Hộ chiếu còn ≥ 6 tháng, ảnh 3.5x4.5 nền trắng, lịch trình tour. Thời gian xử lý 10–14 ngày."
+  },
+  {
+    "id": "ru-luggage",
+    "country": "RU",
+    "topic": "luggage",
+    "keywords": ["hanh ly", "ky gui", "xach tay", "aeroflot", "kg"],
+    "question": "Quy định hành lý Aeroflot?",
+    "answer": "Aeroflot Economy: 1 kiện ≤ 23 kg + 1 xách tay ≤ 10 kg (55x40x25 cm). Không mang chất lỏng > 100 ml trên xách tay. Đồ điện tử để ở vị trí dễ kiểm tra."
+  },
+  {
+    "id": "ru-weather",
+    "country": "RU",
+    "topic": "weather",
+    "keywords": ["thoi tiet", "lanh", "tuyet", "nhiet do", "khi hau", "moscow"],
+    "question": "Thời tiết Nga lúc này?",
+    "answer": "Tháng 6 Moscow ấm áp, có mưa rào chiều tối. Đem áo khoác mỏng + dù gập. Đêm có thể xuống 10°C.",
+    "seasonal": { "season": "summer", "tempRange": "15–25°C" }
+  },
+  {
+    "id": "ru-currency",
+    "country": "RU",
+    "topic": "currency",
+    "keywords": ["tien", "rup", "ruble", "doi tien", "ty gia"],
+    "question": "Đổi tiền Ruble?",
+    "answer": "Tỷ giá tham khảo: 1 RUB ≈ 270 VND. Thẻ Visa/Master tại Nga có thể bị hạn chế — chuẩn bị USD mặt đổi tại quầy ngân hàng (Sberbank). Nên dùng MIR card nếu có."
+  },
+  {
+    "id": "ru-culture",
+    "country": "RU",
+    "topic": "culture",
+    "keywords": ["van hoa", "le nghi", "luu y", "phep tac", "nga"],
+    "question": "Lưu ý văn hóa Nga?",
+    "answer": "Tránh nói chính trị nơi công cộng. Không huýt sáo trong nhà (mê tín). Cụng ly nhìn vào mắt người đối diện. Phụ nữ thường được nhường chỗ ngồi/cửa."
+  }
+]

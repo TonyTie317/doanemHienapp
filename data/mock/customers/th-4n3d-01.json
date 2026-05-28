@@ -1,0 +1,52 @@
+[
+  {
+    "id": "C-TH-001",
+    "tourId": "th-4n3d-01",
+    "fullName": "NGUYEN HOAI NAM",
+    "phone": "0903888777",
+    "roomNumber": "1205",
+    "busPlate": "TH-789-BKK",
+    "guideName": "Phạm Hồng D",
+    "guidePhone": "+66 81 234 5678"
+  },
+  {
+    "id": "C-TH-002",
+    "tourId": "th-4n3d-01",
+    "fullName": "TRAN MY LINH",
+    "phone": "0918222111",
+    "roomNumber": "1206",
+    "busPlate": "TH-789-BKK",
+    "guideName": "Phạm Hồng D",
+    "guidePhone": "+66 81 234 5678"
+  },
+  {
+    "id": "C-TH-003",
+    "tourId": "th-4n3d-01",
+    "fullName": "VO HOANG SON",
+    "phone": "0922333444",
+    "roomNumber": "1207",
+    "busPlate": "TH-789-BKK",
+    "guideName": "Phạm Hồng D",
+    "guidePhone": "+66 81 234 5678"
+  },
+  {
+    "id": "C-TH-004",
+    "tourId": "th-4n3d-01",
+    "fullName": "LE NGOC HA",
+    "phone": "0935666777",
+    "roomNumber": "1208",
+    "busPlate": "TH-789-BKK",
+    "guideName": "Phạm Hồng D",
+    "guidePhone": "+66 81 234 5678"
+  },
+  {
+    "id": "C-TH-005",
+    "tourId": "th-4n3d-01",
+    "fullName": "TRINH BAO NGOC",
+    "phone": "0945123456",
+    "roomNumber": "1209",
+    "busPlate": "TH-789-BKK",
+    "guideName": "Phạm Hồng D",
+    "guidePhone": "+66 81 234 5678"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "C-RU-001",
+    "tourId": "ru-8n7d-01",
+    "fullName": "DO MANH HUNG",
+    "phone": "0901555111",
+    "roomNumber": "812",
+    "busPlate": "M-A123-RU",
+    "guideName": "Lê Quốc C",
+    "guidePhone": "+7 916 555 0199"
+  },
+  {
+    "id": "C-RU-002",
+    "tourId": "ru-8n7d-01",
+    "fullName": "VU LAN ANH",
+    "phone": "0905222333",
+    "roomNumber": "813",
+    "busPlate": "M-A123-RU",
+    "guideName": "Lê Quốc C",
+    "guidePhone": "+7 916 555 0199"
+  },
+  {
+    "id": "C-RU-003",
+    "tourId": "ru-8n7d-01",
+    "fullName": "NGO QUANG TRUONG",
+    "phone": "0986777888",
+    "roomNumber": "814",
+    "busPlate": "M-A123-RU",
+    "guideName": "Lê Quốc C",
+    "guidePhone": "+7 916 555 0199"
+  },
+  {
+    "id": "C-RU-004",
+    "tourId": "ru-8n7d-01",
+    "fullName": "BUI THI MAI",
+    "phone": "0944333222",
+    "roomNumber": "901",
+    "busPlate": "M-A123-RU",
+    "guideName": "Lê Quốc C",
+    "guidePhone": "+7 916 555 0199"
+  },
+  {
+    "id": "C-RU-005",
+    "tourId": "ru-8n7d-01",
+    "fullName": "DANG VAN LONG",
+    "phone": "0966111000",
+    "roomNumber": "902",
+    "busPlate": "M-A123-RU",
+    "guideName": "Lê Quốc C",
+    "guidePhone": "+7 916 555 0199"
+  }
+]

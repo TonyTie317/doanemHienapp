@@ -1,0 +1,61 @@
+[
+  {
+    "id": "kr-5n4d-01",
+    "name": "Hàn Quốc 5N4Đ — Seoul · Nami · Everland",
+    "country": "KR",
+    "countryName": "Hàn Quốc",
+    "region": "EA",
+    "startDate": "2026-05-20",
+    "totalDays": 5,
+    "current_day_index": 2,
+    "destinationLanguages": ["ko", "en"],
+    "guide": { "name": "Trần Minh B", "phone": "+82 10 9876 5432" },
+    "hotelOfDay": {
+      "1": { "name": "Stanford Hotel Seoul", "address": "Sangam-dong, Mapo-gu, Seoul" },
+      "2": { "name": "Ramada Seoul Dongdaemun", "address": "Cheonggyecheon-ro, Jung-gu, Seoul" },
+      "3": { "name": "Elysian Gangchon Resort", "address": "Baeksan-ri, Namsan-myeon, Chuncheon" },
+      "4": { "name": "Ramada Seoul Dongdaemun", "address": "Cheonggyecheon-ro, Jung-gu, Seoul" },
+      "5": { "name": "Sân bay Incheon", "address": "Incheon International Airport" }
+    }
+  },
+  {
+    "id": "ru-8n7d-01",
+    "name": "Nga 8N7Đ — Moscow · Saint Petersburg",
+    "country": "RU",
+    "countryName": "Liên bang Nga",
+    "region": "EE_RU",
+    "startDate": "2026-06-10",
+    "totalDays": 8,
+    "current_day_index": 3,
+    "destinationLanguages": ["ru", "en"],
+    "guide": { "name": "Lê Quốc C", "phone": "+7 916 555 0199" },
+    "hotelOfDay": {
+      "1": { "name": "Azimut Hotel Smolenskaya", "address": "Smolenskaya St, Moscow" },
+      "2": { "name": "Azimut Hotel Smolenskaya", "address": "Smolenskaya St, Moscow" },
+      "3": { "name": "Cosmos Hotel Moscow", "address": "Prospekt Mira 150, Moscow" },
+      "4": { "name": "Sapsan train (Moscow → SPB)", "address": "Leningradsky Station" },
+      "5": { "name": "Park Inn Pulkovskaya", "address": "Pobedy Square 1, Saint Petersburg" },
+      "6": { "name": "Park Inn Pulkovskaya", "address": "Pobedy Square 1, Saint Petersburg" },
+      "7": { "name": "Park Inn Pulkovskaya", "address": "Pobedy Square 1, Saint Petersburg" },
+      "8": { "name": "Sân bay Pulkovo", "address": "Pulkovo International Airport" }
+    }
+  },
+  {
+    "id": "th-4n3d-01",
+    "name": "Thái Lan 4N3Đ — Bangkok · Pattaya",
+    "country": "TH",
+    "countryName": "Thái Lan",
+    "region": "SEA",
+    "startDate": "2026-05-15",
+    "totalDays": 4,
+    "current_day_index": 1,
+    "destinationLanguages": ["en"],
+    "guide": { "name": "Phạm Hồng D", "phone": "+66 81 234 5678" },
+    "hotelOfDay": {
+      "1": { "name": "A-One The Royal Cruise Hotel", "address": "Beach Road, Pattaya" },
+      "2": { "name": "A-One The Royal Cruise Hotel", "address": "Beach Road, Pattaya" },
+      "3": { "name": "Bangkok Palace Hotel", "address": "Petchburi Rd, Bangkok" },
+      "4": { "name": "Sân bay Suvarnabhumi", "address": "Suvarnabhumi Airport" }
+    }
+  }
+]

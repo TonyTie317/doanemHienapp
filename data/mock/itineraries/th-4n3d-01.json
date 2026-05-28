@@ -1,0 +1,45 @@
+{
+  "tourId": "th-4n3d-01",
+  "days": [
+    {
+      "dayIndex": 1,
+      "title": "Ngày 1 — Hà Nội → Bangkok → Pattaya",
+      "items": [
+        { "time": "06:30", "location": "Sân bay Nội Bài T2", "activity": "Tập trung làm thủ tục" },
+        { "time": "09:00", "location": "VN615", "activity": "Bay đi Bangkok" },
+        { "time": "13:00", "location": "Suvarnabhumi", "activity": "Đến Bangkok, xe đi Pattaya" },
+        { "time": "17:00", "location": "Pattaya", "activity": "Nhận phòng, tối tự do bãi biển" }
+      ],
+      "meetingPoint": { "time": "06:30", "location": "Sảnh E, Nội Bài T2" }
+    },
+    {
+      "dayIndex": 2,
+      "title": "Ngày 2 — Đảo Coral · Show Alcazar",
+      "items": [
+        { "time": "08:00", "location": "Cảng Bali Hai", "activity": "Tàu cao tốc đi đảo Coral" },
+        { "time": "12:00", "location": "Đảo Coral", "activity": "Tắm biển, ăn trưa hải sản" },
+        { "time": "19:30", "location": "Alcazar", "activity": "Xem show ca múa chuyển giới" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh A-One The Royal Cruise Hotel" }
+    },
+    {
+      "dayIndex": 3,
+      "title": "Ngày 3 — Pattaya → Bangkok shopping",
+      "items": [
+        { "time": "08:00", "location": "Sảnh khách sạn", "activity": "Trả phòng, đi Bangkok" },
+        { "time": "11:00", "location": "Chùa Phật Vàng", "activity": "Tham quan tượng Phật vàng" },
+        { "time": "14:00", "location": "Asiatique", "activity": "Ăn trưa, mua sắm" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh A-One The Royal Cruise Hotel" }
+    },
+    {
+      "dayIndex": 4,
+      "title": "Ngày 4 — Bangkok → Hà Nội",
+      "items": [
+        { "time": "08:00", "location": "Sảnh Bangkok Palace", "activity": "Trả phòng" },
+        { "time": "11:00", "location": "VN610", "activity": "Bay về Hà Nội" }
+      ],
+      "meetingPoint": { "time": "08:00", "location": "Sảnh Bangkok Palace Hotel" }
+    }
+  ]
+}
